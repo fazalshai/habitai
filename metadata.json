@@ -1,0 +1,6 @@
+{
+  "name": "HabitFlow",
+  "description": "A refined daily habit tracker with personalized goal building, push notifications, and insightful weekly analytics dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
